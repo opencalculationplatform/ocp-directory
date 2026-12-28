@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "footing-bearing-capacity",
+  "title": "Footing, drained bearing capacity (EN 1997-1 Annex D)",
+  "category": "Foundations",
+  "description": "Bearing resistance of a rectangular footing with a level base under a vertical load, drained ground, EN 1997-1 Annex D.4: R/A = c·Nc·sc + q·Nq·sq + 0.5·γ·B·Nγ·sγ, divided by γR (1.4 in Design Approach 2). B ≤ L are the effective sizes (B − 2e). Use the effective weight γ below the water table. φ above 0. Settlement and sliding are not checked.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "Bolt",
+  "title": "Metric bolts, coarse thread (ISO 898-1)",
+  "category": "Fasteners",
+  "description": "Bolts M5 to M36, coarse thread: pitch P, pitch and root diameters d2 and d3, shank area Ag, tensile stress area As, width across flats s (ISO 4014) and medium clearance hole dh (ISO 273; steel structures use other holes, EN 1090-2). Example: Bolt(\"M20\", \"As\").",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

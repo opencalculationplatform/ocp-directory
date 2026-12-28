@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "power-factor-correction",
+  "title": "Power factor correction, three-phase",
+  "category": "Electrical",
+  "description": "Capacitor bank that raises the power factor of a balanced three-phase load: Qc = P·(tanφ1 − tanφ2), and each capacitor of a delta-connected bank C = Qc/(3·2πf·U²). Qc is shown in kW: read kvar. Without harmonics; with converters on the network, look at detuned reactors.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

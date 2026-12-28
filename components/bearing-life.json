@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "bearing-life",
+  "title": "Rolling bearing, rating life (ISO 281)",
+  "category": "Mechanical",
+  "description": "Basic rating life of a rolling bearing (90 % reliability): L10 = (C/P)^p million revolutions, and in hours at the speed n. p is 3 for ball and 10/3 (3.333) for roller bearings; C is the dynamic load rating from the maker, P the equivalent dynamic load.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

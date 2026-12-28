@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "ThermalMaterial",
+  "title": "Building materials, thermal",
+  "category": "Materials",
+  "description": "Typical design conductivity k, density rho and specific heat cp of common building materials, for estimates. For a proof of compliance use ISO 10456, your national table or the maker's declared value, above all for insulation. Example: ThermalMaterial(\"Glass\", \"k\").",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

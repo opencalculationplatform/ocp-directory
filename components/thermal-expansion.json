@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "thermal-expansion",
+  "title": "Thermal expansion and restraint",
+  "category": "Thermal",
+  "description": "Free change of length ΔL = α·L·ΔT of a bar, pipe or rail, and the stress σ = E·α·ΔT and force F = σ·A when its ends cannot move at all. Elastic; a slender member in compression may buckle at a much lower stress. ΔT is the size of the change.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

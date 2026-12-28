@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "pump-power",
+  "title": "Pump power",
+  "category": "Fluids",
+  "description": "Power of a pump: hydraulic Ph = ρ·g·Q·H, at the shaft Ph/ηp, and taken from the network Ph/(ηp·ηm).",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

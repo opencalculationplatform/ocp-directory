@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "cable-voltage-drop-1ph",
+  "title": "Cable voltage drop, single-phase",
+  "category": "Electrical",
+  "description": "Voltage drop of a single-phase or two-wire cable, out and back: ΔU = 2·I·L·(r·cosφ + x·sinφ), as a percentage of the voltage. For direct current use a power factor of 1. Resistance at the working temperature: for copper, the 20 °C value times (234.5 + θ)/254.5. x is about 0.08 Ω/km for low-voltage cables. The current-carrying capacity is not checked.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

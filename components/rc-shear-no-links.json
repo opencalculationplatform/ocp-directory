@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "rc-shear-no-links",
+  "title": "RC member without shear reinforcement (EN 1992-1-1)",
+  "category": "Concrete",
+  "description": "Shear resistance of a slab or beam without links, EN 1992-1-1 6.2.2, no axial force, recommended values: VRd,c = max(0.18/γc·k·(100·ρl·fck)^(1/3), 0.035·k^1.5·√fck)·bw·d, with k = 1 + √(200/d) ≤ 2 and ρl = Asl/(bw·d) ≤ 0.02. Your National Annex may differ. Beams still need minimum links.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

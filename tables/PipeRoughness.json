@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "PipeRoughness",
+  "title": "Pipe roughness",
+  "category": "Pipes",
+  "description": "Absolute roughness for the friction factor, usual design values for new pipes (as on Moody's diagram); old, corroded or scaled pipes are much rougher. Example: PipeRoughness(\"Commercial steel\", \"eps\").",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

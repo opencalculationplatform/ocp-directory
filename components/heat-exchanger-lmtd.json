@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "heat-exchanger-lmtd",
+  "title": "Heat exchanger area, counterflow (LMTD)",
+  "category": "Thermal",
+  "description": "Area of a heat exchanger from the logarithmic mean temperature difference: ΔTlm = (ΔT1 − ΔT2)/ln(ΔT1/ΔT2) with ΔT1 = Th,in − Tc,out and ΔT2 = Th,out − Tc,in, A = Q/(U·F·ΔTlm). F is 1 for pure counterflow and less for other arrangements. ΔT1 and ΔT2 must differ: when they are equal, ΔTlm is that difference.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

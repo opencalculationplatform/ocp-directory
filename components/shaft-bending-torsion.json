@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "shaft-bending-torsion",
+  "title": "Solid shaft, bending and torsion",
+  "category": "Mechanical",
+  "description": "Static strength of a solid round shaft: bending stress σ = 32M/(πd³), shear stress τ = 16T/(πd³), von Mises σv = √(σ² + 3τ²) against σy/S. No stress concentration or fatigue: check keyways, shoulders and rotating bending apart.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

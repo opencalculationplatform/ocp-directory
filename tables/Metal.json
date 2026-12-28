@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "Metal",
+  "title": "Engineering metals, typical properties",
+  "category": "Materials",
+  "description": "Typical room-temperature values for estimates: elastic modulus E, Poisson's ratio nu, density rho, expansion alpha (per K) and conductivity k. Strength depends on grade and treatment and is not given. Use the material's certificate or standard for a final design. Example: Metal(\"Steel\", \"alpha\").",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

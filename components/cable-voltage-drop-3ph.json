@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "cable-voltage-drop-3ph",
+  "title": "Cable voltage drop, three-phase",
+  "category": "Electrical",
+  "description": "Voltage drop of a balanced three-phase cable, ΔU = √3·I·L·(r·cosφ + x·sinφ), as a percentage of the line voltage. Resistance at the working temperature: for copper, the 20 °C value times (234.5 + θ)/254.5. x is about 0.08 Ω/km for low-voltage cables. The current-carrying capacity is not checked.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}
