@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "CableR",
+  "title": "Cable conductor resistance (IEC 60228)",
+  "category": "Electrical",
+  "description": "Largest direct-current resistance of copper and aluminium conductors 1.5 to 300 mm² at 20 °C (IEC 60228, stranded class 2) and, computed from it, at 70 °C (PVC) and 90 °C (XLPE). Large conductors have a little more on alternating current (skin effect). This is not the current-carrying capacity. Example: CableR(25, \"Cu70\").",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

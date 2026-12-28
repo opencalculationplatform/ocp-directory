@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "Air",
+  "title": "Dry air properties, −20 to 100 °C",
+  "category": "Fluids",
+  "description": "Dry air at 1 atm (101.325 kPa) every 10 °C: density rho, dynamic viscosity mu, kinematic viscosity nu, specific heat cp, conductivity k and Prandtl number Pr. Ideal gas, Sutherland's viscosity and a fit of reference conductivities; good to about 1 %. The row is the temperature in °C: Air(20, \"rho\"); rows between are not interpolated.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

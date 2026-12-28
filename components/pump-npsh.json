@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "pump-npsh",
+  "title": "Pump suction, NPSH check",
+  "category": "Fluids",
+  "description": "Net positive suction head available at a pump that lifts from an open or closed tank: NPSHa = (p0 − pv)/(ρ·g) − z − hf, against the pump's NPSHr plus a margin. p0 is absolute (101.3 kPa at sea level, open tank); z is the pump above the liquid, negative when below it.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

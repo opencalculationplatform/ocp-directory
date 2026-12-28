@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "PipeEN10255",
+  "title": "Steel pipes, medium series (EN 10255)",
+  "category": "Pipes",
+  "description": "Threadable steel tubes DN 8 to DN 150, medium series: outside diameter Do, wall t, inside diameter Di, steel area A, flow area Ai and mass G (plain ends, 7850 kg/m³). Nominal sizes. Example: PipeEN10255(50, \"Di\").",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

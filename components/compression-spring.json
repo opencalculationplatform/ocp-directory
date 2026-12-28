@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "compression-spring",
+  "title": "Helical compression spring",
+  "category": "Mechanical",
+  "description": "Round-wire compression spring: rate k = G·d⁴/(8·D³·n), deflection s = F/k and shear stress at the inside of the coil with the Wahl factor, τ = Kw·8FD/(πd³). D is the mean coil diameter and n the number of active coils. Static load; buckling, solid length and fatigue are not checked.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

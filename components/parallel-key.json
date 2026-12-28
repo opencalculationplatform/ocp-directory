@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "parallel-key",
+  "title": "Parallel key, bearing pressure",
+  "category": "Mechanical",
+  "description": "One parallel key (DIN 6885): force at the shaft surface F = 2T/d, bearing pressure on the hub side p = F/((h − t1)·l) and shear τ = F/(b·l). l is the length that carries: without the round ends. The permissible pressure depends on the weaker of hub and key, and on shock.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

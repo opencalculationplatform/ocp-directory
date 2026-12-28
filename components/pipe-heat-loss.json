@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "pipe-heat-loss",
+  "title": "Insulated pipe, heat loss",
+  "category": "Thermal",
+  "description": "Steady heat loss of an insulated pipe: q = (Tp − Ta)/(ln(D/d)/(2πλ) + 1/(π·D·h)), with D = d + 2s, the temperature at the outside of the insulation, and the loss of the bare pipe with the same h. The pipe wall and the film inside are neglected. h is about 10 W/(m²·K) indoors in still air, more in wind.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

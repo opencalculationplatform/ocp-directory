@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "ParallelKey",
+  "title": "Parallel keys (DIN 6885-1)",
+  "category": "Machine elements",
+  "description": "Parallel keys for shafts over 6 to 110 mm: the shaft diameters each is for (over d_min, up to d_max), width b, height h, depth in the shaft t1 and in the hub t2. Example: ParallelKey(\"14x9\", \"t1\") for a 50 mm shaft.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

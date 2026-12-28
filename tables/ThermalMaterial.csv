@@ -1,0 +1,20 @@
+Material;k [W/m/K];rho [kg/m^3];cp [J/kg/K]
+Concrete 2000;1.35;2000;1000
+Concrete 2400;2.0;2400;1000
+Reinforced concrete 1%;2.3;2300;1000
+Reinforced concrete 2%;2.5;2400;1000
+Cement mortar;1.0;1800;1000
+Gypsum plasterboard;0.25;900;1000
+Gypsum plaster;0.57;1300;1000
+Timber 500;0.13;500;1600
+Timber 700;0.18;700;1600
+OSB;0.13;650;1700
+Glass;1.0;2500;750
+Steel;50;7800;450
+Stainless steel;17;7900;500
+Aluminium alloy;160;2800;880
+Copper;380;8900;380
+Mineral wool (typical);0.036;40;1030
+EPS (typical);0.036;20;1450
+XPS (typical);0.034;35;1450
+PUR/PIR (typical);0.025;32;1400

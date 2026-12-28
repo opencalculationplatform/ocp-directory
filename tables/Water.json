@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "Water",
+  "title": "Water properties, 0 to 100 °C",
+  "category": "Fluids",
+  "description": "Water at atmospheric pressure every 5 °C: density rho, dynamic viscosity mu, kinematic viscosity nu, specific heat cp, conductivity k, Prandtl number Pr and vapour pressure pv (absolute). From the IAPWS correlations, within 0.1 % of NIST. The row is the temperature in °C: Water(20, \"rho\"); rows between are not interpolated.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

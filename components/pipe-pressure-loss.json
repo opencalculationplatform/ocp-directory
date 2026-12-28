@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "pipe-pressure-loss",
+  "title": "Pipe pressure loss (Darcy–Weisbach)",
+  "category": "Fluids",
+  "description": "Pressure loss of a full round pipe in turbulent flow: Δp = (f·L/D + ΣK)·ρv²/2, with the friction factor of Swamee and Jain (within about 1 to 3 % of Colebrook, for Re from 5000 to 10⁸ and ε/D up to 0.01). For laminar flow (Re below 2300) f is 64/Re instead. ΣK adds up the bends, valves, inlet and outlet.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "pressure-vessel-shell",
+  "title": "Pressure vessel, cylindrical shell (ASME VIII-1 UG-27)",
+  "category": "Mechanical",
+  "description": "Thickness of a cylindrical shell under internal pressure (circumferential stress): t = P·R/(S·E − 0.6·P) plus the corrosion allowance, and the pressure the nominal thickness allows. For t ≤ R/2 and P ≤ 0.385·S·E. Ends, openings, external pressure and other loads are not checked.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

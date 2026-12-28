@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "bolt-shear-tension",
+  "title": "Bolt in shear and tension (EN 1993-1-8)",
+  "category": "Steel members",
+  "description": "One bolt, one shear plane through the thread, EN 1993-1-8 Table 3.4: Fv,Rd = αv·fub·As/γM2, Ft,Rd = 0.9·fub·As/γM2, and together Fv/Fv,Rd + Ft/(1.4·Ft,Rd) ≤ 1. αv is 0.6 for classes 4.6, 5.6 and 8.8, and 0.5 for 4.8, 5.8, 6.8 and 10.9. Bearing, punching and prying are not checked.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

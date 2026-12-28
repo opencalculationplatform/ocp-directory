@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "channel-manning",
+  "title": "Open channel, rectangular (Manning)",
+  "category": "Fluids",
+  "description": "Uniform flow in a rectangular open channel: v = R^(2/3)·√S/n with R = b·h/(b + 2h), the flow it carries and its Froude number (below 1 is subcritical). n is about 0.013 for smooth concrete, 0.025 for earth and 0.030 for a natural stream. Add freeboard to the depth.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "Table",
+  "id": "PipeSch40",
+  "title": "Steel pipes, schedule 40 (ASME B36.10M)",
+  "category": "Pipes",
+  "description": "Steel pipes DN 15 to DN 300 (NPS ½ to 12), schedule 40: outside diameter Do, wall t, inside diameter Di, steel area A, flow area Ai and mass G (plain ends, 7850 kg/m³). Nominal sizes. Example: PipeSch40(100, \"Di\").",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}

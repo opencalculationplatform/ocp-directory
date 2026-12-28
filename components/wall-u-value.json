@@ -1,0 +1,10 @@
+{
+  "kind": "Component",
+  "id": "wall-u-value",
+  "title": "Wall U-value, three layers (ISO 6946)",
+  "category": "Thermal",
+  "description": "Thermal transmittance of a wall, roof or floor of up to three plain layers: U = 1/(Rsi + Σ d/λ + Rse), and the heat flow at a temperature difference. Rsi is 0.13 for walls, 0.10 for roofs and 0.17 for floors; Rse is 0.04. For fewer layers give a thickness of 0. Studs, fixings and air gaps are not included.",
+  "version": 1,
+  "author": "Alireza",
+  "published": "2026-12-29"
+}
